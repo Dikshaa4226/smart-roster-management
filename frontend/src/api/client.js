@@ -1,4 +1,4 @@
-const API_BASE = import.meta.env.VITE_API_URL || '/api';
+const API_BASE = 'https://smart-roster-management-a4xi.onrender.com/api';
 
 async function request(path, options = {}) {
   const url = `${API_BASE}${path}`;
